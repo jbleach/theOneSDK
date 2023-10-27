@@ -72,8 +72,8 @@ Returns a list of the LotR Book Chapters - may request a specific chapter by id 
 - `listCharacterQuotes( required optionsObject )`
 
 ### Options
-- ID
-examples:
+####ID
+example:
 ```js
 theone.listMovieQuotes({id: "5cd95395de30eff6ebccde5c"});
 ```
