@@ -1,4 +1,4 @@
-# congenial-octo-waffle
+# Lord of the Rings SDK
 
 This SDK was created to help with development of Lord of the Rings (LotR) related
 projects that use Javascript, providing a simple and easy interface to communicate with
@@ -72,34 +72,32 @@ Returns a list of the LotR Book Chapters - may request a specific chapter by id 
 - `listCharacterQuotes( required optionsObject )`
 
 ### Options
-####ID
+- ID
 examples:
-
-'''js
+```js
 theone.listMovieQuotes({id: "5cd95395de30eff6ebccde5c"});
-'''
+```
 
-####Filtering
+- Filtering
 examples:
-
+```js
 theone.listMovies({name: "The Return of the King"});
 theone.listCharacters({name!: "Gandalf"});  // note '!' for negative match
 theone.listCharacters({race: "Hobbit,Human"});
 theone.listQuotes({ dialog: "/precious/i" });
+```
 
-####Pagination
+- Pagination
 examples:
-
-'''js
+```js
 theone.listCharacters({limit: 50});
 theone.listCharacters({page: 2});
 theone.listCharacters({offset: 100});
-'''
+```
 
-####Sorting
+- Sorting
 examples:
-
-'''js
+```js
 theone.listCharacters({sort: "name:asc"});
 theone.listQuotes({sort: "character:desc"});
-'''
+```
