@@ -74,12 +74,14 @@ Returns a list of the LotR Book Chapters - may request a specific chapter by id 
 ### Options
 - ID
 examples:
+
 '''js
 theone.listMovieQuotes({id: "5cd95395de30eff6ebccde5c"});
 '''
 
 - Filtering
 examples:
+
 theone.listMovies({name: "The Return of the King"});
 theone.listCharacters({name!: "Gandalf"});  // note '!' for negative match
 theone.listCharacters({race: "Hobbit,Human"});
@@ -87,6 +89,7 @@ theone.listQuotes({ dialog: "/precious/i" });
 
 - Pagination
 examples:
+
 '''js
 theone.listCharacters({limit: 50});
 theone.listCharacters({page: 2});
@@ -95,6 +98,7 @@ theone.listCharacters({offset: 100});
 
 - Sorting
 examples:
+
 '''js
 theone.listCharacters({sort: "name:asc"});
 theone.listQuotes({sort: "character:desc"});
